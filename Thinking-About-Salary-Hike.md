@@ -1,4 +1,4 @@
-![](https://302mzo3s6lif441niv3xmjco-wpengine.netdna-ssl.com/wp-content/uploads/2015/10/The-Real-Effect-Of-A-Salary-Increase-On-Your-Life.jpg)
+![](https://www.ferratum.mx/sites/ferratum.mx/files/mitos_prestamo.png)
 
 Well, who doesn't love a hefty paycheck? We all might work for different reasons, but at the end of the day a good salary does motivate us and keep up the zeal at work.
 
